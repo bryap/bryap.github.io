@@ -1,0 +1,170 @@
+<!DOCTYPE HTML>
+
+<html>
+	<head>
+
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-79XBZ4630Q"></script>
+		<script>
+		  window.dataLayer = window.dataLayer || [];
+		  function gtag(){dataLayer.push(arguments);}
+		  gtag('js', new Date());
+
+		  gtag('config', 'G-79XBZ4630Q');
+		</script>
+		<title>Case Study - Technology Health Scorecard</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="single is-preload">
+
+			<div id="wrapper">
+
+					<header id="header">
+						<h1><a href="index.html">Brya K. Patterson Portfolio</a></h1>
+						<nav class="links">
+							<ul>
+								<li><a href="projects_work.html">Projects</a></li>
+								<li><a href="resume_skills.html">Resume</a></li>
+								<li><a href="about_contact.html">About</a></li>
+							</ul>
+						</nav>
+						<nav class="main">
+							<ul>
+								<li class="menu">
+									<a class="fa-bars" href="#menu">Menu</a>
+								</li>
+							</ul>
+						</nav>
+					</header>
+
+					<section id="menu">
+						<h1>Menu</h1>
+							<section>
+								<ul class="links">
+									<li>
+										<a href="projects_work.html">
+											<h3>Projects and Other Works</h3>
+											<p>End-to-end data pipelines, predictive ML models, research, and passion projects.</p>
+										</a>
+									</li>
+									<li>
+										<a href="resume_skills.html">
+											<h3>Resume and Skills</h3>
+											<p>Technical expertise, toolstack, and professional career history.</p>
+										</a>
+									</li>
+									<li>
+										<a href="about_contact.html">
+											<h3>About and Contact</h3>
+											<p>Bio, professional background, and how to connect.</p>
+										</a>
+									</li>
+								</ul>
+							</section>
+					</section>
+
+					<div id="main">
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2><a href="#">Measuring What You Manage: Building a Technology Health Scorecard</a></h2>
+										<p>Brya K. Patterson, Technology Engagement Administrator, Nonprofit Technology Case Study (2026)</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2026-11-10">November 10, 2026</time>
+										<a href="#" class="author"><span class="name">Brya K. Patterson</span><img src="images/profile.jpg" alt="" /></a>
+									</div>
+								</header>
+								<span class="image featured"><img src="images/health-unsplash.jpg" alt="" /></span>
+
+								<h3>Executive Summary</h3>
+								<ol>
+									<li><strong>The Challenge: </strong>Leadership at a multi-site nonprofit had no shared, objective view of its technology. Device, security, and patch data lived inside the managed service provider's (MSP's) tools. Status reports were anecdotal, so budget requests were hard to prioritize or defend.</li>
+									<li><strong>Impact: </strong>I designed a <strong>17-metric scorecard across five domains</strong>, specified the data contract with the MSP, and delivered the baseline report <strong>within a day of receiving the data</strong>. The monthly report now runs with <strong>no manual rebuild</strong>, and leadership adopted device security risk as the lens for prioritizing upgrades and patching.</li>
+									<li><strong>Core Capabilities: </strong>Data Requirements Design, Vendor Data Governance, AI-Assisted Analysis, Executive Reporting.</li>
+								</ol>
+								<br>
+								<br>
+								<h3>The Results</h3>
+								<p>The scorecard turned three raw vendor exports into a single monthly view that answers a question every leader asks: <em>"How healthy is our technology, who owns the gaps, and what will it cost to close them?"</em></p>
+								<ul>
+									<li><strong>A shared standard: </strong>Every metric has an ID, a target, a status (met, watch, below), a month-over-month trend, and an owner (agency, MSP, or shared).</li>
+									<li><strong>Decisions, not just data: </strong>Each report ends with the top risks, questions for the vendor, and decisions for leadership. That gave the executive team a concrete basis for sequencing upgrade work.</li>
+									<li><strong>Cost-aware findings: </strong>The baseline showed that the largest gaps could be closed with labor and existing licenses rather than new spend. That reframed the budget conversation from "buy more" to "use what we have."</li>
+									<li><strong>Repeatable: </strong>A persistent analysis context means every monthly run applies the same standards, so trends are comparable from month to month.</li>
+								</ul>
+
+								<section class="leadership-pillars">
+								    <div class="pillar-card">
+								        <h3>Define the Data Contract</h3>
+								        <p>Specified exactly what the MSP should send: fields, file format, shared device IDs across files, time zones, and a data dictionary.</p>
+								    </div>
+
+								    <div class="pillar-card">
+								        <h3>Standards Before Scores</h3>
+								        <p>Drafted versioned standards (v0.1) with targets and owners, reviewed with leadership and the vendor before anyone was graded.</p>
+								    </div>
+
+								    <div class="pillar-card">
+								        <h3>Decisions, Not Dashboards</h3>
+								        <p>Structured every report around risks, owners, vendor questions, and leadership decisions, with data caveats stated up front.</p>
+								    </div>
+								</section>
+
+								<details class="project-deep-dive">
+							    <summary>View Full Case Study</summary>
+							    <div class="details-content">
+
+								<h3>Overview</h3>
+								<p>Shortly after the agency moved to a new MSP, I needed a way to show leadership where technology stood, align the vendor on shared standards, and justify costs for foundational projects. The data existed, but it sat inside the vendor's remote monitoring and management (RMM) platform, and nobody at the agency could see it. This project built the bridge: a defined data feed, a draft set of standards, and a monthly report designed for decision-makers.</p>
+
+								<h3>Approach: Four Building Blocks</h3>
+								<ol>
+									<li><strong>The data contract: </strong>I wrote a formal data request covering three datasets: a device inventory snapshot, patch status per device, and service tickets. Each spec listed the required fields and asked for CSV files with shared device IDs so the files could be joined, time zones noted, and a short data dictionary. The vendor agreed to a monthly delivery cadence.</li>
+									<li><strong>Versioned standards: </strong>I drafted 17 metrics across five domains: <em>Inventory, Lifecycle, Security, Patching,</em> and <em>Standardization</em>. Each metric carries an ID (for example, <code>SEC-01</code>), a target, and a named owner, so accountability is built into the report instead of argued about afterward.</li>
+									<li><strong>A repeatable analysis environment: </strong>I set up an AI-assisted analysis workspace with a persistent context file covering the organization, the audience, the standards, and the report format. Every run reads it first, so month two is scored exactly like month one.</li>
+									<li><strong>An executive report format: </strong>Summary → top risks (each with an owner) → questions for the vendor → decisions for leadership → data caveats → full scorecard.</li>
+								</ol>
+
+								<h3>Key Insights</h3>
+								<ul>
+									<li><strong>Coverage is not currency: </strong>A security tool being installed is not the same as a device being protected and up to date. Separating "is it there?" from "is it current?" changed which work came first.</li>
+									<li><strong>Say what the data can't tell you: </strong>The first patch export was partial. Instead of hiding that, the report flagged it as a caveat and turned it into a specific question for the vendor. That built trust in the numbers that <em>were</em> solid.</li>
+									<li><strong>Ownership drives action: </strong>Tagging each metric as agency-owned, vendor-owned, or shared turned a list of problems into a list of assignments.</li>
+								</ul>
+
+								<h3>What's Next</h3>
+								<ul>
+									<li>Month-over-month trend lines as each new data delivery arrives.</li>
+									<li>Adding service-level (SLA) and ticket data to measure vendor performance alongside device health.</li>
+									<li>Expanding the scorecard into broader <strong>agency health reporting</strong> covering technology utilization, security posture, and cost, while the data infrastructure for program-outcome reporting is built.</li>
+								</ul>
+
+							    </div>
+								</details>
+
+							</article>
+
+					</div>
+
+					<section id="footer">
+						<h4>Let's Connect!</h4>
+								<p>Connect with me via LinkedIn or email.</p>
+						<ul class="icons">
+									<li><a href="https://www.linkedin.com/in/brya-patterson/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="mailto:brya.patterson@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+								</ul>
+								<p class="copyright">&copy; 2026 Brya K. Patterson Portfolio. Design: <a href="https://html5up.net/future-imperfect">HTML5 UP - Future Imperfect</a>. Images: <a href="http://unsplash.com">Unsplash</a>.</p>
+					</section>
+
+			</div>
+
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
