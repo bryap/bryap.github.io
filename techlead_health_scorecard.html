@@ -127,6 +127,37 @@
 									<li><strong>An executive report format: </strong>Summary → top risks (each with an owner) → questions for the vendor → decisions for leadership → data caveats → full scorecard.</li>
 								</ol>
 
+								<h3>Metrics Data Dictionary</h3>
+								<p>The 17 graded metrics I designed and track, plus 3 context metrics. A metric is <strong>Met</strong> at its target, <strong>Watch</strong> when it's within an agreed tolerance, and <strong>Below</strong> otherwise. Security metrics have no tolerance.</p>
+								<div class="table-wrapper">
+									<table>
+										<thead><tr><th>ID</th><th>Domain</th><th>Metric</th><th>Definition</th><th>Target</th><th>Owner</th></tr></thead>
+										<tbody>
+											<tr><td><code>INV-01</code></td><td>Inventory</td><td>Managed devices</td><td>Devices in the monitoring export</td><td>Context</td><td>Shared</td></tr>
+											<tr><td><code>INV-02</code></td><td>Inventory</td><td>Windows 11 share</td><td>Windows devices on Windows 11 ÷ all Windows devices</td><td>≥ 100%</td><td>Shared</td></tr>
+											<tr><td><code>INV-03</code></td><td>Inventory</td><td>Windows 10 devices</td><td>Count of devices still on Windows 10</td><td>0</td><td>Shared</td></tr>
+											<tr><td><code>LIF-01</code></td><td>Lifecycle</td><td>Supported OS</td><td>Devices whose OS version still receives security updates</td><td>≥ 100%</td><td>Shared</td></tr>
+											<tr><td><code>LIF-02</code></td><td>Lifecycle</td><td>End of support within 90 days</td><td>Devices whose OS version reaches end of support in the next 90 days</td><td>0</td><td>Vendor</td></tr>
+											<tr><td><code>LIF-03</code></td><td>Lifecycle</td><td>Memory standard</td><td>Devices with at least 16 GB of RAM</td><td>≥ 90%</td><td>Organization</td></tr>
+											<tr><td><code>LIF-04</code></td><td>Lifecycle</td><td>Hardware replacement candidates</td><td>Devices whose CPU can't run the current OS</td><td>0</td><td>Organization</td></tr>
+											<tr><td><code>SEC-01</code></td><td>Security</td><td>Antivirus healthy</td><td>Devices where antivirus is running and reporting</td><td>100%</td><td>Vendor</td></tr>
+											<tr><td><code>SEC-02</code></td><td>Security</td><td>Required agents present</td><td>Devices with both the monitoring (RMM) and detection (EDR) agents</td><td>100%</td><td>Vendor</td></tr>
+											<tr><td><code>SEC-03</code></td><td>Security</td><td>RMM agent current</td><td>Devices on the newest monitoring-agent version</td><td>≥ 95%</td><td>Vendor</td></tr>
+											<tr><td><code>SEC-04</code></td><td>Security</td><td>Remote-access tools to review</td><td>Devices with a remote-access tool installed</td><td>0</td><td>Vendor</td></tr>
+											<tr><td><code>SEC-05</code></td><td>Security</td><td>Third-party antivirus</td><td>Devices with a non-standard or trial antivirus</td><td>0</td><td>Vendor</td></tr>
+											<tr><td><code>PAT-01</code></td><td>Patching</td><td>Recent patch installed</td><td>Windows devices with a patch released in the last 45 days installed</td><td>≥ 95%</td><td>Vendor</td></tr>
+											<tr><td><code>PAT-02</code></td><td>Patching</td><td>Missing from patch report</td><td>Windows devices with no patch records at all</td><td>0</td><td>Vendor</td></tr>
+											<tr><td><code>PAT-03</code></td><td>Patching</td><td>Rebooted within 7 days</td><td>Devices restarted in the last 7 days, so patches apply</td><td>≥ 90%</td><td>Shared</td></tr>
+											<tr><td><code>STD-01</code></td><td>Standardization</td><td>Current office suite</td><td>Windows devices on the current, supported office suite</td><td>≥ 100%</td><td>Shared</td></tr>
+											<tr><td><code>STD-02</code></td><td>Standardization</td><td>End-of-life software</td><td>Devices with software that no longer gets security fixes</td><td>0</td><td>Shared</td></tr>
+											<tr><td><code>STD-03</code></td><td>Standardization</td><td>Naming standard</td><td>Hostnames matching the naming convention</td><td>≥ 100%</td><td>Vendor</td></tr>
+											<tr><td><code>STD-04</code></td><td>Standardization</td><td>Distinct software titles</td><td>Unique software titles across the fleet</td><td>Context</td><td>Shared</td></tr>
+											<tr><td><code>STD-05</code></td><td>Standardization</td><td>One-off titles</td><td>Titles installed on only one device</td><td>Context</td><td>Shared</td></tr>
+										</tbody>
+									</table>
+								</div>
+								<p><em>Owners:</em> <strong>Vendor</strong> = the managed service provider fixes it · <strong>Organization</strong> = budget or policy on our side · <strong>Shared</strong> = the vendor does the work and we approve scheduling or spend.</p>
+
 								<h3>Key Insights</h3>
 								<ul>
 									<li><strong>Coverage is not currency: </strong>A security tool being installed is not the same as a device being protected and up to date. Separating "is it there?" from "is it current?" changed which work came first.</li>
@@ -144,6 +175,7 @@
 															<h3>Resources</h3>
 								<ul>
 									<li><a href="https://github.com/bryap/agent-playbooks/tree/main/04-technology-health-scorecard">Technology Health Scorecard Playbook and Pipeline (Github)</a></li>
+									<li><a href="https://github.com/bryap/agent-playbooks/blob/main/04-technology-health-scorecard/data-dictionary.md">Full Data Dictionary (inputs, derived fields, outputs)</a></li>
 									<li><a href="techlead_agent_playbooks.html">All Agent Playbooks</a></li>
 								</ul>
 
